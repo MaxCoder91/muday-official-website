@@ -106,7 +106,10 @@ body {
     background: white;
 }
 
-/* HERO */
+
+/* =====================================
+   ATMOSPHERIC HERO
+===================================== */
 
 .hero {
     min-height: 100vh;
@@ -118,18 +121,48 @@ body {
     align-items: center;
     justify-content: center;
 
+    overflow: hidden;
+
     background-color: #080808;
+}
+
+/* Background photography */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.82)
+        ),
+        url("../assets/backgrounds/hero-background.png");
+
+    background-position: center;
+    background-size: cover;
+
+    opacity: 0.65;
+
+    transform: scale(1.03);
+
+    z-index: 0;
 }
 
 .hero-overlay {
     position: absolute;
     inset: 0;
 
-    background: radial-gradient(
-        ellipse at center,
-        transparent 10%,
-        rgba(0,0,0,0.65) 100%
-    );
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(0, 0, 0, 0.05) 0%,
+            rgba(0, 0, 0, 0.65) 100%
+        );
+
+    z-index: 1;
 }
 
 .hero-content {
@@ -149,39 +182,90 @@ body {
 .hero-logo {
     width: min(75vw, 650px);
     max-height: 65vh;
+
     object-fit: contain;
+
+    filter: drop-shadow(0 0 12px rgba(0,0,0,0.5));
 }
 
 .hero-subtitle {
     margin-top: 30px;
-    color: var(--muted);
+
+    color: #c1bdb5;
 
     font-family: Arial, sans-serif;
     font-size: 11px;
     letter-spacing: 6px;
 }
 
-.scroll-indicator {
+/* =====================================
+   BIOGRAPHY ATMOSPHERE
+===================================== */
+
+.biography {
+    position: relative;
+    isolation: isolate;
+
+    overflow: hidden;
+}
+
+.biography-background {
     position: absolute;
-    top: calc(100% + 45px);
+    inset: 0;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 8, 8, 0.96),
+            rgba(8, 8, 8, 0.82)
+        ),
+        linear-gradient(
+            rgba(8, 8, 8, 0.35),
+            rgba(8, 8, 8, 0.75)
+        ),
+        url("../assets/backgrounds/biography-background.png");
 
-    color: var(--muted);
-    text-decoration: none;
+    background-position: center;
+    background-size: cover;
 
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+    opacity: 0.55;
+
+    z-index: -1;
 }
 
-.scroll-arrow {
-    font-size: 20px;
-    animation: float 2s infinite ease-in-out;
+.biography .section-container {
+    position: relative;
+    z-index: 2;
 }
+
+/* =====================================
+   SUBTLE ATMOSPHERIC TEXTURE
+===================================== */
+
+.section:not(.biography) {
+    background-color: #080808;
+}
+
+.discography {
+    background-image:
+        linear-gradient(
+            rgba(8, 8, 8, 0.96),
+            rgba(8, 8, 8, 0.96)
+        );
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-content {
+        animation: none;
+    }
+
+    .scroll-arrow {
+        animation: none;
+    }
+}
+
 
 /* GENERAL SECTIONS */
 
