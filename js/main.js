@@ -32,7 +32,6 @@ const translations = {
         shirtModel1: "Polera logo Muday",
         shirtModel2: "Polera Bajo Fuego Danzamos",
         shirtModel3: "Polera Promocional BFD",
-
         merchPurchaseInfo: "Para solicitar una polera, escribe a muday.metal@gmail.com. Los envíos están disponibles únicamente dentro de Chile y se realizan por pagar. También es posible coordinar una entrega presencial en alguna estación del Metro de Santiago.",
 
         contactText: "Para consultas, contrataciones y otras comunicaciones, puedes contactar directamente con MUDAY."
@@ -69,7 +68,6 @@ const translations = {
         shirtModel1: "MUDAY Logo T-shirt",
         shirtModel2: "Bajo Fuego Danzamos T-shirt",
         shirtModel3: "BFD Promotional T-shirt",
-
         merchPurchaseInfo: "To order a T-shirt, contact us at muday.metal@gmail.com. Shipping is available within Chile only and is paid by the recipient. In-person delivery can also be arranged at a Santiago Metro station.",
 
         contactText: "For inquiries, bookings and other communications, you can contact MUDAY directly."
