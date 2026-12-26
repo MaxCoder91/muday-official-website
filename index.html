@@ -28,7 +28,7 @@
 
             <a href="#home" data-i18n="home">Inicio</a>
             <a href="#biography" data-i18n="biography">Biografía</a>
-            <a href="#discography" data-i18n="discography">Discografía</a>
+            <a href="#music" data-i18n="music">Música</a>
             <a href="#merch" data-i18n="merch">Merchandising</a>
             <a href="#contact" data-i18n="contact">Contacto</a>
 
@@ -95,6 +95,7 @@
                     <h2 data-i18n="biography">Biografía</h2>
                 </div>
 
+
                 <div class="biography-content">
 
                     <div class="biography-text">
@@ -117,7 +118,7 @@
                             encuentra inspiración en la historia de Chile,
                             particularmente en los acontecimientos del
                             siglo XVI y los conflictos entre el pueblo
-                            Mapuche y los invasores españoles.
+                            Mapuche y el invasor español.
                         </p>
 
                         <p data-i18n="bio4">
@@ -129,7 +130,7 @@
                         </p>
 
                         <p data-i18n="bio5">
-                            En 2025, MUDAY publica su primer álbum
+                            El 26 de Enero de 2025, MUDAY publica su primer álbum
                             de estudio, Bajo Fuego Danzamos.
                             Actualmente, la banda trabaja en la
                             composición de su segundo álbum.
@@ -137,7 +138,27 @@
 
                     </div>
 
+                    <aside class="biography-details">
+
+                        <div class="bio-detail">
+                            <span data-i18n="bioOriginLabel">ORIGEN</span>
+                            <p data-i18n="bioOrigin">Santiago, Chile</p>
+                        </div>
+
+                        <div class="bio-detail">
+                            <span data-i18n="bioSoundLabel">SONIDO</span>
+                            <p data-i18n="bioSound">Black Metal · Melódico · Folk</p>
+                        </div>
+
+                        <div class="bio-detail">
+                            <span data-i18n="bioConceptLabel">CONCEPTO</span>
+                            <p data-i18n="bioConcept">Historia de Chile</p>
+                        </div>
+
+                    </aside>
+
                 </div>
+
 
             </div>
 
@@ -146,13 +167,13 @@
 
         <!-- DISCOGRAPHY -->
 
-        <section class="section discography" id="discography">
+        <section class="section discography" id="music">
 
             <div class="section-container">
 
                 <div class="section-heading">
                     <span class="section-number">02</span>
-                    <h2 data-i18n="discography">Discografía</h2>
+                    <h2 data-i18n="music">Música</h2>
                 </div>
 
                 <article class="featured-album">
@@ -188,9 +209,44 @@
 
                         </p>
 
-                        <div class="album-links">
+                        <div class="album-links" aria-label="Plataformas de música">
 
-                            <!-- Agregaremos los enlaces oficiales -->
+                            <a class="platform-link" href="https://open.spotify.com/intl-es/artist/2NVA7r6uz2tO7tfCafSYmy"
+                                target="_blank" rel="noopener noreferrer" aria-label="Escuchar MUDAY en Spotify">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10.5" fill="currentColor"/>
+                                    <path d="M6.2 9.1c3.9-1.2 8.4-.8 11.6 1.1M7.1 12.1c3.2-1 7-.6 9.8.9M7.9 15c2.7-.7 5.8-.4 8.1.8"
+                                        fill="none" stroke="#080808" stroke-width="1.45" stroke-linecap="round"/>
+                                </svg>
+                                <span>Spotify</span>
+                            </a>
+
+                            <a class="platform-link" href="https://www.youtube.com/channel/UC0tmWxuWfAwroc4P2GMo0iQ"
+                                target="_blank" rel="noopener noreferrer" aria-label="Escuchar MUDAY en YouTube Music">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                    <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                                    <path d="M10 8.7 15.3 12 10 15.3Z" fill="currentColor"/>
+                                </svg>
+                                <span>YouTube Music</span>
+                            </a>
+
+                            <a class="platform-link" href="https://music.apple.com/gd/artist/muday/1794374561"
+                                target="_blank" rel="noopener noreferrer" aria-label="Escuchar MUDAY en Apple Music">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M16.7 3.4c-.9.1-2 .7-2.6 1.4-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.7-1.3.6-.7 1-1.7.8-2.8ZM19.7 16.9c-.5 1.1-.8 1.6-1.4 2.5-.9 1.3-2.1 2.9-3.6 2.9-1.3 0-1.6-.8-3.4-.8s-2.2.8-3.5.8c-1.5 0-2.7-1.5-3.6-2.8C1.7 15.7 1.4 11.2 3 8.9c1.1-1.6 2.8-2.5 4.4-2.5 1.4 0 2.3.8 3.5.8 1.1 0 1.8-.8 3.5-.8 1.3 0 2.7.7 3.8 1.8-3.3 1.8-2.8 6.5 1.5 8.7Z" fill="currentColor"/>
+                                </svg>
+                                <span>Apple Music</span>
+                            </a>
+
+                            <a class="platform-link" href="https://www.amazon.com/music/player/artists/B0B82KF41Z/muday"
+                                target="_blank" rel="noopener noreferrer" aria-label="Escuchar MUDAY en Amazon Music">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M4 7.5h1.8l2.1 7.1 2-5.1h1.8l2 5.1 2.1-7.1h1.8l-3.1 10h-1.7l-2-5.2-2 5.2H7.1Z" fill="currentColor"/>
+                                    <path d="M5 20c4.3 2.2 10.2 1.7 14-1.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                                </svg>
+                                <span>Amazon Music</span>
+                            </a>
 
                         </div>
 
@@ -214,20 +270,52 @@
                     <h2 data-i18n="merch">Merchandising</h2>
                 </div>
 
+                <p class="merch-intro" data-i18n="merchIntro">
+                    Poleras oficiales de MUDAY.
+                </p>
+
                 <div class="merch-gallery">
 
-                    <!--
-                    Los productos se incorporarán
-                    cuando tengamos las fotografías oficiales.
-                    -->
+                    <article class="merch-card">
+                        <div class="merch-image">
+                            <img src="assets/merch/polera-1.webp"
+                                alt="Polera negra MUDAY con el logotipo de la banda en blanco."
+                                loading="lazy">
+                        </div>
+                        <div class="merch-information">
+                            <h3 data-i18n="shirtModel1">Polera logo Muday</h3>
+                            <p class="merch-price">$10.500 CLP</p>
+                        </div>
+                    </article>
 
-                    <p class="merch-placeholder"
-                        data-i18n="merchPlaceholder">
+                    <article class="merch-card">
+                        <div class="merch-image">
+                            <img src="assets/merch/polera-2.webp"
+                                alt="Polera negra MUDAY con diseño gráfico de Bajo Fuego Danzamos."
+                                loading="lazy">
+                        </div>
+                        <div class="merch-information">
+                            <h3 data-i18n="shirtModel2">Polera Bajo Fuego Danzamos</h3>
+                            <p class="merch-price">$10.500 CLP</p>
+                        </div>
+                    </article>
 
-                        Official merchandise coming soon.
+                    <article class="merch-card">
+                        <div class="merch-image">
+                            <img src="assets/merch/polera-3.webp"
+                                alt="Polera negra MUDAY con logotipo y título Bajo Fuego Danzamos."
+                                loading="lazy">
+                        </div>
+                        <div class="merch-information">
+                            <h3 data-i18n="shirtModel3">Polera Promocional BFD</h3>
+                            <p class="merch-price">$10.500 CLP</p>
+                        </div>
+                    </article>
 
-                    </p>
+                </div>
 
+                <div class="merch-conditions">
+                    <p data-i18n="merchPurchaseInfo">Para solicitar una polera, escribe a muday.metal@gmail.com. Los envíos están disponibles únicamente dentro de Chile y se realizan por pagar. También es posible coordinar una entrega presencial en alguna estación del Metro de Santiago.</p>
                 </div>
 
             </div>
@@ -254,11 +342,48 @@
                         con MUDAY.
                     </p>
 
-                    <!-- Incorporaremos el correo oficial -->
-
                     <p class="contact-email">
-                        CONTACT EMAIL
+                        muday.metal@gmail.com
                     </p>
+
+                    <div class="social-links contact-socials" aria-label="Redes sociales oficiales">
+
+                        <a class="social-link" href="https://www.instagram.com/mudaycl/"
+                            target="_blank" rel="noopener noreferrer" aria-label="Instagram de MUDAY">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                <circle cx="17.7" cy="6.5" r="1.1" fill="currentColor"/>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+
+                        <a class="social-link" href="https://www.facebook.com/profile.php?id=61571795745818"
+                            target="_blank" rel="noopener noreferrer" aria-label="Facebook de MUDAY">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14 21v-8h2.7l.4-3.1H14V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.1H8V13h2.6v8Z" fill="currentColor"/>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+
+                        <a class="social-link" href="https://www.youtube.com/@MudayCl"
+                            target="_blank" rel="noopener noreferrer" aria-label="Canal de YouTube de MUDAY">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M22 7.2a2.8 2.8 0 0 0-2-2C18.2 4.7 12 4.7 12 4.7s-6.2 0-8 .5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.5 12 29 29 0 0 0 2 16.8a2.8 2.8 0 0 0 2 2c1.8.5 8 .5 8 .5s6.2 0 8-.5a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .5-4.8 29 29 0 0 0-.5-4.8Z" fill="currentColor"/>
+                                <path d="m10 8.8 5.2 3.2-5.2 3.2Z" fill="#080808"/>
+                            </svg>
+                            <span>YouTube</span>
+                        </a>
+
+                        <a class="social-link" href="https://muday.bandcamp.com/"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bandcamp de MUDAY">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8.2 6h13L15.8 18H2.8Z" fill="currentColor"/>
+                            </svg>
+                            <span>Bandcamp</span>
+                        </a>
+
+                    </div>
 
                     <p class="contact-location">
                         SANTIAGO · CHILE

@@ -4,10 +4,15 @@ const translations = {
     es: {
         home: "Inicio",
         biography: "Biografía",
-        discography: "Discografía",
+        music: "Música",
         merch: "Merchandising",
         contact: "Contacto",
-        explore: "Explorar",
+        bioOriginLabel: "ORIGEN",
+        bioOrigin: "Santiago, Chile",
+        bioSoundLabel: "SONIDO",
+        bioSound: "Black Metal · Melódico · Folk",
+        bioConceptLabel: "CONCEPTO",
+        bioConcept: "Historia de Chile",
 
         bio1: "MUDAY es una banda de black metal originaria de Santiago, Chile, cuya propuesta musical combina las bases del género con elementos melódicos y pasajes de inspiración folk.",
 
@@ -23,7 +28,12 @@ const translations = {
 
         albumDescription: "Primer álbum de estudio de MUDAY. Una obra que representa el comienzo de la identidad musical y conceptual de la banda.",
 
-        merchPlaceholder: "Merchandising oficial próximamente.",
+        merchIntro: "Poleras oficiales de MUDAY.",
+        shirtModel1: "Polera logo Muday",
+        shirtModel2: "Polera Bajo Fuego Danzamos",
+        shirtModel3: "Polera Promocional BFD",
+
+        merchPurchaseInfo: "Para solicitar una polera, escribe a muday.metal@gmail.com. Los envíos están disponibles únicamente dentro de Chile y se realizan por pagar. También es posible coordinar una entrega presencial en alguna estación del Metro de Santiago.",
 
         contactText: "Para consultas, contrataciones y otras comunicaciones, puedes contactar directamente con MUDAY."
     },
@@ -31,10 +41,15 @@ const translations = {
     en: {
         home: "Home",
         biography: "Biography",
-        discography: "Discography",
+        music: "Music",
         merch: "Merchandise",
         contact: "Contact",
-        explore: "Explore",
+        bioOriginLabel: "ORIGIN",
+        bioOrigin: "Santiago, Chile",
+        bioSoundLabel: "SOUND",
+        bioSound: "Black Metal · Melodic · Folk",
+        bioConceptLabel: "CONCEPT",
+        bioConcept: "History of Chile",
 
         bio1: "MUDAY is a black metal band from Santiago, Chile, combining the foundations of the genre with melodic elements and folk-inspired passages.",
 
@@ -50,7 +65,12 @@ const translations = {
 
         albumDescription: "MUDAY's debut full-length album, marking the beginning of the band's musical and conceptual identity.",
 
-        merchPlaceholder: "Official merchandise coming soon.",
+        merchIntro: "Official MUDAY T-shirts.",
+        shirtModel1: "MUDAY Logo T-shirt",
+        shirtModel2: "Bajo Fuego Danzamos T-shirt",
+        shirtModel3: "BFD Promotional T-shirt",
+
+        merchPurchaseInfo: "To order a T-shirt, contact us at muday.metal@gmail.com. Shipping is available within Chile only and is paid by the recipient. In-person delivery can also be arranged at a Santiago Metro station.",
 
         contactText: "For inquiries, bookings and other communications, you can contact MUDAY directly."
     }
@@ -75,7 +95,7 @@ languageToggle.addEventListener("click", () => {
 
         const key = element.dataset.i18n;
 
-        if (translations[currentLanguage][key]) {
+        if (translations[currentLanguage][key] !== undefined) {
 
             element.textContent =
                 translations[currentLanguage][key];
