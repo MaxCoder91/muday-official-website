@@ -1,0 +1,307 @@
+
+/* ================================
+   MUDAY - OFFICIAL WEBSITE
+   GLOBAL STYLES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #e5e5e5;
+    font-family: Georgia, serif;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 85px;
+
+    padding: 0 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(8, 8, 8, 0.92);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    z-index: 1000;
+}
+
+.brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #fff;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.language-button {
+    background: none;
+    border: none;
+    color: #ddd;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #080808;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.45),
+            rgba(0,0,0,0.75)
+        ),
+        url("../assets/backgrounds/hero-background.jpg");
+
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            transparent 10%,
+            rgba(0,0,0,0.5) 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    padding: 120px 20px 50px;
+
+    animation: fadeIn 1.8s ease;
+}
+
+.hero-logo {
+    display: block;
+
+    width: min(75vw, 650px);
+    max-height: 65vh;
+
+    object-fit: contain;
+}
+
+.hero-subtitle {
+    margin-top: 35px;
+
+    color: #b8b8b8;
+
+    font-size: 12px;
+    letter-spacing: 6px;
+    text-align: center;
+}
+
+.scroll-indicator {
+    position: absolute;
+    top: calc(100% + 55px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    color: #999;
+    text-decoration: none;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.scroll-arrow {
+    font-size: 20px;
+    animation: float 2s infinite ease-in-out;
+}
+
+/* ================================
+   CONTENT PLACEHOLDERS
+================================ */
+
+.content-placeholder {
+    min-height: 70vh;
+
+    padding: 120px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-top: 1px solid #202020;
+}
+
+.content-placeholder h2 {
+    font-size: clamp(25px, 4vw, 45px);
+    font-weight: normal;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+.menu-button {
+    display: none;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+    width: 23px;
+    height: 1px;
+    background: #ddd;
+    margin: 6px;
+}
+
+@media (max-width: 900px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .navigation {
+        display: none;
+
+        position: absolute;
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+        padding: 30px;
+
+        flex-direction: column;
+        align-items: center;
+
+        background: #090909;
+        border-bottom: 1px solid #292929;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero-logo {
+        width: min(88vw, 520px);
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .brand {
+        font-size: 19px;
+        letter-spacing: 3px;
+    }
+
+    .header-tools {
+        gap: 12px;
+    }
+
+    .hero-logo {
+        width: 94vw;
+    }
+
+}
